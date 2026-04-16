@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Restaurant Menu</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f5f7fa;
+  color:#222;
+}
+
+header{
+  background:linear-gradient(135deg,#16a34a,#2563eb);
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+
+header h1{
+  margin:0;
+  font-size:30px;
+}
+
+header p{
+  margin-top:8px;
+  font-size:14px;
+}
+
+.category{
+  padding:20px;
+}
+
+.category h2{
+  color:#2563eb;
+  border-left:5px solid #16a34a;
+  padding-left:10px;
+}
+
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:15px;
+}
+
+.card h3{
+  margin:0 0 8px;
+}
+
+.price{
+  color:#16a34a;
+  font-size:20px;
+  font-weight:bold;
+}
+
+.btn{
+  display:block;
+  text-align:center;
+  background:#25D366;
+  color:white;
+  padding:12px;
+  margin-top:12px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#2563eb;
+  color:white;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Star Restaurant</h1>
+  <p>Scan • Choose • Order</p>
+</header>
+
+<section class="category">
+  <h2>Starters</h2>
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1608039755401-742074f0548d" alt="">
+      <div class="card-content">
+        <h3>Chicken Tikka</h3>
+        <p>Grilled spicy chicken pieces.</p>
+        <div class="price">₹180</div>
+        <a class="btn" href="https://wa.me/917633801161?text=I want Chicken Tikka">Order on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="">
+      <div class="card-content">
+        <h3>Paneer Tikka</h3>
+        <p>Soft paneer grilled with spices.</p>
+        <div class="price">₹160</div>
+        <a class="btn" href="https://wa.me/917633801161?text=I want Paneer Tikka">Order on WhatsApp</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="category">
+  <h2>Main Course</h2>
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604908177522-402d8b0a3e3a" alt="">
+      <div class="card-content">
+        <h3>Chicken Biryani</h3>
+        <p>Traditional aromatic biryani.</p>
+        <div class="price">₹220</div>
+        <a class="btn" href="https://wa.me/917633801161?text=I want Chicken Biryani">Order on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7" alt="">
+      <div class="card-content">
+        <h3>Butter Chicken</h3>
+        <p>Rich creamy chicken curry.</p>
+        <div class="price">₹240</div>
+        <a class="btn" href="https://wa.me/917633801161?text=I want Butter Chicken">Order on WhatsApp</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="category">
+  <h2>Beverages</h2>
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551024709-8f23befc6cf7" alt="">
+      <div class="card-content">
+        <h3>Cold Coffee</h3>
+        <p>Chilled creamy coffee.</p>
+        <div class="price">₹90</div>
+        <a class="btn" href="https://wa.me/917633801161?text=I want Cold Coffee">Order on WhatsApp</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  Order Now • WhatsApp: +91 7633801161
+</footer>
+
+</body>
+</html>
