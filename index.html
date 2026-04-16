@@ -15,7 +15,7 @@ body{
 
 header{
   background:linear-gradient(135deg,#16a34a,#2563eb);
-  color:white;
+  color:#fff;
   text-align:center;
   padding:25px;
 }
@@ -23,11 +23,6 @@ header{
 header h1{
   margin:0;
   font-size:30px;
-}
-
-header p{
-  margin-top:8px;
-  font-size:14px;
 }
 
 .category{
@@ -47,10 +42,15 @@ header p{
 }
 
 .card{
-  background:white;
+  background:#fff;
   border-radius:16px;
   overflow:hidden;
   box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
 }
 
 .card img{
@@ -63,10 +63,6 @@ header p{
   padding:15px;
 }
 
-.card h3{
-  margin:0 0 8px;
-}
-
 .price{
   color:#16a34a;
   font-size:20px;
@@ -76,13 +72,27 @@ header p{
 .btn{
   display:block;
   text-align:center;
-  background:#25D366;
-  color:white;
+  background:#2563eb;
+  color:#fff;
   padding:12px;
   margin-top:12px;
+  border:none;
   border-radius:10px;
-  text-decoration:none;
   font-weight:bold;
+  cursor:pointer;
+}
+
+.cart-btn{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:white;
+  padding:15px 20px;
+  border-radius:50px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
 }
 
 footer{
@@ -101,79 +111,122 @@ footer{
 </header>
 
 <section class="category">
-  <h2>Starters</h2>
-  <div class="menu-grid">
+<h2>Starters</h2>
+<div class="menu-grid">
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1608039755401-742074f0548d" alt="">
-      <div class="card-content">
-        <h3>Chicken Tikka</h3>
-        <p>Grilled spicy chicken pieces.</p>
-        <div class="price">₹180</div>
-        <a class="btn" href="https://wa.me/917633801161?text=I want Chicken Tikka">Order on WhatsApp</a>
-      </div>
-    </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1608039755401-742074f0548d">
+<div class="card-content">
+<h3>Chicken Tikka</h3>
+<p>Grilled spicy chicken pieces.</p>
+<div class="price">₹180</div>
+<button class="btn" onclick="addToCart('Chicken Tikka',180)">Add to Cart</button>
+</div>
+</div>
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="">
-      <div class="card-content">
-        <h3>Paneer Tikka</h3>
-        <p>Soft paneer grilled with spices.</p>
-        <div class="price">₹160</div>
-        <a class="btn" href="https://wa.me/917633801161?text=I want Paneer Tikka">Order on WhatsApp</a>
-      </div>
-    </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947">
+<div class="card-content">
+<h3>Paneer Tikka</h3>
+<p>Soft paneer grilled with spices.</p>
+<div class="price">₹160</div>
+<button class="btn" onclick="addToCart('Paneer Tikka',160)">Add to Cart</button>
+</div>
+</div>
 
-  </div>
+</div>
 </section>
 
 <section class="category">
-  <h2>Main Course</h2>
-  <div class="menu-grid">
+<h2>Main Course</h2>
+<div class="menu-grid">
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1604908177522-402d8b0a3e3a" alt="">
-      <div class="card-content">
-        <h3>Chicken Biryani</h3>
-        <p>Traditional aromatic biryani.</p>
-        <div class="price">₹220</div>
-        <a class="btn" href="https://wa.me/917633801161?text=I want Chicken Biryani">Order on WhatsApp</a>
-      </div>
-    </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604908177522-402d8b0a3e3a">
+<div class="card-content">
+<h3>Chicken Biryani</h3>
+<p>Traditional aromatic biryani.</p>
+<div class="price">₹220</div>
+<button class="btn" onclick="addToCart('Chicken Biryani',220)">Add to Cart</button>
+</div>
+</div>
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7" alt="">
-      <div class="card-content">
-        <h3>Butter Chicken</h3>
-        <p>Rich creamy chicken curry.</p>
-        <div class="price">₹240</div>
-        <a class="btn" href="https://wa.me/917633801161?text=I want Butter Chicken">Order on WhatsApp</a>
-      </div>
-    </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7">
+<div class="card-content">
+<h3>Butter Chicken</h3>
+<p>Rich creamy chicken curry.</p>
+<div class="price">₹240</div>
+<button class="btn" onclick="addToCart('Butter Chicken',240)">Add to Cart</button>
+</div>
+</div>
 
-  </div>
+</div>
 </section>
 
 <section class="category">
-  <h2>Beverages</h2>
-  <div class="menu-grid">
+<h2>Beverages</h2>
+<div class="menu-grid">
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1551024709-8f23befc6cf7" alt="">
-      <div class="card-content">
-        <h3>Cold Coffee</h3>
-        <p>Chilled creamy coffee.</p>
-        <div class="price">₹90</div>
-        <a class="btn" href="https://wa.me/917633801161?text=I want Cold Coffee">Order on WhatsApp</a>
-      </div>
-    </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551024709-8f23befc6cf7">
+<div class="card-content">
+<h3>Cold Coffee</h3>
+<p>Chilled creamy coffee.</p>
+<div class="price">₹90</div>
+<button class="btn" onclick="addToCart('Cold Coffee',90)">Add to Cart</button>
+</div>
+</div>
 
-  </div>
+</div>
 </section>
+
+<div class="cart-btn" onclick="sendOrder()">
+🛒 Send Order
+</div>
 
 <footer>
-  Order Now • WhatsApp: +91 7633801161
+Order Now • WhatsApp: +91 7633801161
 </footer>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const tableNumber = params.get("table") || "Unknown";
+
+let cart = [];
+
+function addToCart(item, price){
+  const existing = cart.find(p => p.item === item);
+  if(existing){
+    existing.qty++;
+  }else{
+    cart.push({item, price, qty:1});
+  }
+  alert(item + " added to cart");
+}
+
+function sendOrder(){
+  if(cart.length === 0){
+    alert("Your cart is empty");
+    return;
+  }
+
+  let message = "Hello,%0A%0AI want to order:%0A";
+  let total = 0;
+
+  cart.forEach(p => {
+    const lineTotal = p.price * p.qty;
+    total += lineTotal;
+    message += `- ${p.item} x${p.qty} = ₹${lineTotal}%0A`;
+  });
+
+  message += `%0ATable Number: ${tableNumber}`;
+  message += `%0ATotal: ₹${total}`;
+
+  const url = `https://wa.me/917633801161?text=${message}`;
+  window.open(url, "_blank");
+}
+</script>
 
 </body>
 </html>
